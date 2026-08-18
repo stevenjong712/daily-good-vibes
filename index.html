@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Good Vibes Generator</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- html2canvas for generating downloadable images -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Your Daily Good Vibes ✨</h1>
+        <button class="btn-main" onclick="generateVibes()">Get Positive Vibes</button>
+
+        <div id="vibeCard" class="card">
+            <div class="card-image-wrapper" id="cardBg">
+                <div class="card-overlay"></div>
+                <p class="quote-text" id="quoteText">Click above to generate pure positivity!</p>
+            </div>
+            <div class="share-actions">
+                <a id="waShare" href="#" target="_blank" class="btn-share whatsapp">Share to WhatsApp</a>
+                <button onclick="downloadStoryImage()" class="btn-share download">📥 Download for IG Story</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
